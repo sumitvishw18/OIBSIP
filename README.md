@@ -1,2 +1,31 @@
-# OIBSIP
-WEB DEVELOPMENT AND DESIGNING INTERNSHIP PROJECTS - OASIS INFOBYTE
+OASIS INFOBYTE INTERNSHIP
+
+Welcome to my Web Development and Designing Internship Projects at Oasis Infobyte.
+
+About Me
+
+Name: Sumit Brijesh Vishwakarma
+Internship Track: Web Development & Designing
+Level: Level 2 – Intermediate
+
+Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+
+Internship Projects
+
+No.| Project| Status
+1| Calculator| In Progress
+2| Tribute Page| Pending
+3| To-Do Web App| Pending
+4| Login Authentication System| Pending
+
+Repository Structure
+
+Each project will be maintained in a separate folder with its source code, README and screenshots.
+
+Purpose
+
+This repository contains my internship projects and practical learning progress during the Oasis Infobyte Web Development and Designing Internship.
