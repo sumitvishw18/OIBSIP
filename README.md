@@ -16,11 +16,12 @@ Technologies
 
 Internship Projects
 
-No.| Project| Status
-1| Calculator| In Progress
-2| Tribute Page| Pending
-3| To-Do Web App| Pending
-4| Login Authentication System| Pending
+| Project | Status |
+|---|---|
+| Calculator | Completed |
+| Tribute Page | Completed |
+| To-Do Web App | Pending |
+| Login Authentication System | Pending |
 
 Repository Structure
 
