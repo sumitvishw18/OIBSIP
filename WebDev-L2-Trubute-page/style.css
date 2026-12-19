@@ -1,0 +1,296 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101820;
+    color: white;
+    line-height: 1.6;
+}
+
+
+/* Header */
+header {
+    background-color: #080d13;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    color: #f5c542;
+    font-size: 40px;
+}
+
+header p {
+    color: #cccccc;
+}
+
+
+/* Navigation */
+nav {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f5c542;
+}
+
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #182b3a, #101820);
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #f5c542;
+    margin-bottom: 15px;
+}
+
+.virat-image {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #f5c542;
+    margin-bottom: 25px;
+}
+
+
+/* Common Sections */
+section {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #f5c542;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+
+/* About Section */
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: justify;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #dddddd;
+}
+
+
+/* Career Section */
+.career {
+    background-color: #192734;
+}
+
+.timeline {
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.timeline-card {
+    background-color: #101820;
+    border-left: 5px solid #f5c542;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: left;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.timeline-card h3 {
+    color: #f5c542;
+    margin-bottom: 10px;
+}
+
+.timeline-card:hover {
+    transform: translateX(8px);
+    background-color: #243746;
+}
+
+
+/* Achievements Section */
+.achievement-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.achievement-card {
+    background-color: #192734;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border-bottom: 4px solid #f5c542;
+    transition: 0.3s;
+}
+
+.achievement-card h3 {
+    color: #f5c542;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.achievement-card:hover {
+    transform: translateY(-8px);
+    background-color: #243746;
+}
+
+
+/* Records Section */
+.records {
+    background-color: #192734;
+}
+
+.records-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.record-card {
+    background-color: #101820;
+    padding: 35px 20px;
+    border-radius: 12px;
+    border: 1px solid #f5c542;
+    transition: 0.3s;
+}
+
+.record-card h3 {
+    color: #f5c542;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.record-card:hover {
+    transform: scale(1.05);
+}
+
+
+/* Inspiration Section */
+.inspiration {
+    background-color: #101820;
+}
+
+.quote-card {
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: #192734;
+    border-left: 5px solid #f5c542;
+    border-radius: 10px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.quote-card h3 {
+    color: #f5c542;
+    margin-bottom: 15px;
+}
+
+.quote-card p {
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.quote-card span {
+    color: #f5c542;
+    font-weight: bold;
+}
+
+.quote-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Footer */
+footer {
+    background-color: #080d13;
+    text-align: center;
+    padding: 20px;
+    color: #f5c542;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .virat-image {
+        width: 170px;
+        height: 170px;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+    .quote-card {
+        padding: 20px;
+    }
+
+}
