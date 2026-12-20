@@ -20,7 +20,7 @@ Internship Projects
 |---|---|
 | Calculator | Completed |
 | Tribute Page | Completed |
-| To-Do Web App | Pending |
+| To-Do Web App | Completed |
 | Login Authentication System | Pending |
 
 Repository Structure
