@@ -1,11 +1,13 @@
-OASIS INFOBYTE INTERNSHIP
+OASIS INFOBYTE INTERNSHIP 🚀
 
 Welcome to my Web Development and Designing Internship Projects at Oasis Infobyte.
 
-About Me
+ ~ About Me ~
 
 Name: Sumit Brijesh Vishwakarma
+
 Internship Track: Web Development & Designing
+
 Level: Level 2 – Intermediate
 
 Technologies
@@ -21,7 +23,7 @@ Internship Projects
 | Calculator | Completed |
 | Tribute Page | Completed |
 | To-Do Web App | Completed |
-| Login Authentication System | Pending |
+| Login Authentication System | Completed |
 
 Repository Structure
 
@@ -34,5 +36,5 @@ This repository contains my internship projects and practical learning progress 
 
 Connect With Me :
 
-- GitHub: "Sumit Vishwakarma" (https://github.com/sumitvishw18)
+- GitHub: "Sumitvishw18" (https://github.com/sumitvishw18)
 - LinkedIn: "Sumit Vishwakarma" (https://www.linkedin.com/in/sumit-vishwakarma-5074b4412/)
