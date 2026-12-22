@@ -30,7 +30,7 @@ This project is created to showcase the life and cricket journey of Virat Kohli 
 ![Career](./screenshots/Career.png)
 
 ### Achievements Section
-![Achievements](./screenshots/Achievements.png)
+![Achievements](./screenshots/Achievments.png)
 
 ### Inspiration Section
 ![Inspiration](./screenshots/Inspiration.png)
