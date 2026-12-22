@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Authentication System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Welcome</h1>
+
+      
+        <div id="register-form">
+            <h2>Create Account</h2>
+
+            <input type="text" id="reg-username" placeholder="Enter Username">
+            <input type="email" id="reg-email" placeholder="Enter Email">
+            <input type="password" id="reg-password" placeholder="Enter Password">
+
+            <button id="register-btn">Register</button>
+
+            <p id="register-message"></p>
+
+            <p class="switch-text">
+                Already have an account?
+                <button class="switch-btn" id="show-login">Login</button>
+            </p>
+        </div>
+
+        
+        <div id="login-form" hidden>
+            <h2>Login</h2>
+
+            <input type="email" id="login-email" placeholder="Enter Email">
+            <input type="password" id="login-password" placeholder="Enter Password">
+
+            <button id="login-btn">Login</button>
+
+            <p id="login-message"></p>
+
+            <p class="switch-text">
+                Don't have an account?
+                <button class="switch-btn" id="show-register">Register</button>
+            </p>
+        </div>
+
+        
+        <div id="dashboard" hidden>
+            <h2>Dashboard</h2>
+            <p>Login Successful!</p>
+            <button id="logout-btn">Logout</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
