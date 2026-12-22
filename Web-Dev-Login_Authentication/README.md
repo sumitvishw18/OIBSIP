@@ -46,9 +46,6 @@ A simple and responsive Login Authentication System built using HTML, CSS and Ja
 
 ![Password Validation](./password.png.png)
 
-### 6. Project Preview
-
-![Project Preview](./hero.png.png)
 
 ## Project Structure
 
