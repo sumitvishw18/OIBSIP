@@ -78,3 +78,5 @@ This project uses browser LocalStorage and SHA-256 hashing for learning purposes
 ## Developed By
 
 **Sumit Vishwakarma**
+
+. GitHub: https://github.com/sumitvishw18
