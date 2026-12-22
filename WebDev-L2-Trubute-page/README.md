@@ -48,7 +48,7 @@ WebDev-L2-Tribute-Page/
 
 ![Career](screenshots/Career.png)
 
-![Achievements](screenshots/Achievments.png.)
+![Achievements](screenshots/Achievments.png)
 
 ![Inspiration](screenshots/Inspiration.png)
 
