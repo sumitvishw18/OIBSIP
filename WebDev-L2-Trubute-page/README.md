@@ -42,13 +42,15 @@ WebDev-L2-Tribute-Page/
 
 ## Screenshots
 
-![Hero](screenshots/hero.png.png)
+![Logo](screenshots/logo.png)
 
-![About](screenshots/about.png.png)
+![About](screenshots/about.png)
 
-![Achievements](screenshots/achievments.png.png)
+![Career](screenshots/career.png)
 
-![Inspiration](screenshots/inspiration.png.png)
+![Achievements](screenshots/achievments.png.)
+
+![Inspiration](screenshots/inspiration.png)
 
 ## Learning Outcomes
 
