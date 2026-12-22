@@ -44,13 +44,13 @@ WebDev-L2-Tribute-Page/
 
 ![Logo](screenshots/logo.png)
 
-![About](screenshots/about.png)
+![About](screenshots/About.png)
 
-![Career](screenshots/career.png)
+![Career](screenshots/Career.png)
 
-![Achievements](screenshots/achievments.png.)
+![Achievements](screenshots/Achievments.png.)
 
-![Inspiration](screenshots/inspiration.png)
+![Inspiration](screenshots/Inspiration.png)
 
 ## Learning Outcomes
 
