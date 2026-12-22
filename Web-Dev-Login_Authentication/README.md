@@ -61,7 +61,6 @@ WebDev-L2-Login-Authentication/
 ├── Dashboard.png.png
 ├── Authentication.png.png
 ├── password.png.png
-└── hero.png.png
 ```
 
 ## How to Run
