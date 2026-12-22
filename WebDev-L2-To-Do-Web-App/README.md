@@ -1,4 +1,5 @@
 # To-Do Web App
+**Project:** Task 3 – To-Do Web App
 
 A simple and interactive To-Do List Application developed as part of the Oasis Infobyte Web Development and Designing Internship.
 
@@ -48,4 +49,5 @@ WebDev-L2-To-Do-Web-App/
 
 Oasis Infobyte – Web Development and Designing Internship
 
-**Project:** Task 3 – To-Do Web App
+. GitHub: https://github.com/sumitvishw18
+
